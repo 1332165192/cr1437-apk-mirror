@@ -8,5 +8,7 @@
 | 小黑屋 | web1n.stopapp.apk |
 | 冰箱 Ice Box | com.catchingnow.icebox.apk |
 | 炼妖壶 Island | com.oasisfeng.island.apk |
+| Scene | com.omarea.vtools.apk |
+| 雹 Hail | com.aistra.hail.apk |
 
 > 下载地址见 **Releases** 页。
